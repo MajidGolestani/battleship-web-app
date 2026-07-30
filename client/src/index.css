@@ -1,0 +1,358 @@
+:root {
+  --text: #263044;
+  --muted: #667085;
+  --bg: #f4f7fb;
+  --panel: #ffffff;
+  --border: #d9e2ef;
+  --primary: #1d4ed8;
+  --primary-dark: #173ea8;
+  --danger: #dc2626;
+  --success: #15803d;
+  --shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+
+#root {
+  min-height: 100vh;
+}
+
+.app-viewport-container {
+  min-height: 100vh;
+}
+
+
+.main-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 32px;
+  background: #000000;
+  color: white;
+}
+
+.navbar-brand {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.login-form-inline,
+.user-logged-in {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.login-form-inline input {
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.btn-login,
+.btn-logout,
+.btn-casual,
+.btn-tournament-create,
+.btn-join {
+  border: none;
+  border-radius: 6px;
+  padding: 9px 14px;
+  font-weight: 600;
+  background: var(--primary);
+  color: white;
+}
+
+.btn-login:hover,
+.btn-casual:hover,
+.btn-tournament-create:hover,
+.btn-join:hover {
+  background: var(--primary-dark);
+}
+
+.btn-logout {
+  background: var(--danger);
+}
+
+.auth-error-text {
+  color: #fecaca;
+  font-size: 14px;
+}
+
+
+.dashboard-layout-grid {
+  max-width: 800px;
+  margin: 28px auto;
+  padding: 0 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.gameplay-column,
+.scoreboard-column {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+.nav-menu-link {
+  background: none;
+  border: none;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.nav-menu-link:hover {
+  color: white;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.nav-menu-link.active {
+  color: white;
+  background: rgba(255, 255, 255, 0.25);
+  font-weight: 600;
+}
+
+.game-controller-panel,
+.scoreboard-panel,
+.battlegrid-container,
+.empty-game-placeholder {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: var(--shadow);
+}
+
+.game-controller-panel h3,
+.scoreboard-panel h2 {
+  margin-top: 0;
+  color: #0f172a;
+}
+
+.control-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 16px 0;
+}
+
+.control-row select,
+.join-tournament-form input {
+  padding: 9px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.actions-block {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+
+.join-tournament-form {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.join-tournament-form input {
+  flex: 1;
+}
+
+.status-banner-alert,
+.stats-error {
+  margin-top: 14px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.empty-game-placeholder {
+  text-align: center;
+  color: var(--muted);
+}
+
+
+.scoreboard-data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+}
+
+.scoreboard-data-table th,
+.scoreboard-data-table td {
+  padding: 12px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+}
+
+.scoreboard-data-table th {
+  background: #eff6ff;
+  color: #172554;
+}
+
+.text-success {
+  color: var(--success);
+  font-weight: 700;
+}
+
+.text-danger {
+  color: var(--danger);
+  font-weight: 700;
+}
+
+.badge-rate {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: #dbeafe;
+  color: #1e40af;
+  font-weight: 700;
+}
+
+
+.grid-telemetry-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+  font-weight: 600;
+}
+
+.status-badge {
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: #e5e7eb;
+}
+
+.status-badge.WON {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status-badge.LOST {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.game-matrix-wrapper {
+  display: inline-block;
+  background: #090d16;
+  padding: 8px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.grid-board-row {
+  display: flex;
+}
+
+.grid-cell {
+  width: 38px;
+  height: 38px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #1e293b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  user-select: none;
+  cursor: pointer;
+  transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  border-radius: 6px;
+  margin: 1.5px;
+  position: relative;
+}
+
+.grid-cell:hover {
+  background: #3b82f6;
+  transform: scale(1.12);
+  box-shadow: 0 0 12px rgba(59, 130, 246, 0.6);
+  z-index: 10;
+}
+
+.grid-cell.water {
+  background: #0f172a;
+  border-color: rgba(255, 255, 255, 0.04);
+}
+
+.grid-cell.hit {
+  background: #ef4444;
+  box-shadow: 0 0 12px rgba(239, 68, 68, 0.6);
+}
+
+.grid-cell.hit.sunk {
+  background: #7f1d1d;
+  color: white;
+  box-shadow: 0 0 12px rgba(127, 29, 29, 0.8);
+}
+
+.ship-cell-sunk {
+  background: #7f1d1d;
+  color: white;
+}
+
+.ship-cell-intact {
+  background: #e2e8f0;
+  border-color: #94a3b8;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.25);
+}
+
+.victory-banner {
+  color: var(--success);
+}
+
+.defeat-banner {
+  color: var(--danger);
+}
+
+
+@media (max-width: 900px) {
+  .main-navbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .login-form-inline,
+  .join-tournament-form,
+  .control-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .dashboard-layout-grid {
+    grid-template-columns: 1fr;
+  }
+}
